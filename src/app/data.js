@@ -4,13 +4,13 @@
 export const profile = {
   name: 'Navya Khurana',
   tagline: '',
-  lede: 'i’m a cs and math student at umd, graduating in december 2026.',
+  lede: 'i’m a cs grad from umd (december 2026) with a math minor.',
   notes: [
     'i enjoy building projects and working with people who are genuinely excited about what they’re building. i also like reading papers and digging through codebases to understand how things work in practice. outside of tech, i enjoy music, the gym, and finding new things to get into.',
     'say hi!',
   ],
   credits: [
-    ['currently', 'research software engineer @ uc davis health'],
+    ['most recently', 'research software engineer @ uc davis health'],
     ['previously', 'software engineer intern @ visa · summer 2026'],
     ['interested in', 'software, ai, and research'],
   ],
@@ -77,9 +77,9 @@ export const atlas = [
     id: 'ucdavis',
     title: 'UC Davis Health',
     role: 'Research Software Engineer · Sacramento, CA',
-    when: 'Aug 2025 — now',
+    when: 'Aug 2025 — Dec 2026',
     start: 'Aug 2025',
-    end: 'present',
+    end: 'Dec 2026',
     color: '#ff6a5a',
     art: { kind: 'health', dx: -192, dy: -20 },
     labelLeft: true,
