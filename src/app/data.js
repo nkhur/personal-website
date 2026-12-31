@@ -249,10 +249,10 @@ export const studio = [
   },
   {
     status: 'experiment',
-    title: 'a background you can conduct',
-    text: 'turn on the camera and your hand conducts the background: point to pick a chord, move up and down the staff, pinch to add notes, tilt to bend them.',
+    title: 'a background you control',
+    text: 'turn on your camera and use your hand to control the background chords: move your hand to pick a chord, pinch to change the notes, tilt to bend them.',
     action: 'hand',
-    actionLabel: 'try the camera',
+    actionLabel: 'try hand control',
   },
 ];
 

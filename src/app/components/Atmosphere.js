@@ -13,8 +13,8 @@
 //
 // Hand tracking (opt-in) takes over the chords:
 //  index finger x -> which chord, y -> up/down the staff, tilt -> bends the notes,
-//  pinch -> squeezes the chord together (fingers closed) or spreads it wide (open), and
-//  adds/removes notes.
+//  thumb-index pinch -> squeezes the chord together and drops notes (closed), or spreads it
+//  wide and adds notes (open).
 
 import { useEffect, useRef } from 'react';
 
@@ -169,7 +169,7 @@ export default function Atmosphere({ control }) {
       px += (tx - px) * 0.12; py += (ty - py) * 0.12; light += (want - light) * 0.05;
       handMix += ((handOn ? 1 : 0) - handMix) * 0.08;
 
-      // chord arrangement: the section's voicing, unless a hand is steering
+      // chord arrangement: the section's voicing, unless a hand is controlling it
       let voicingIdx = secIdx, tCount = VOICINGS[secIdx].length, tTranspose = 0, tBend = 0, tSpread = 1;
       if (handOn) {
         voicingIdx = Math.min(VOICINGS.length - 1, Math.floor(clamp((c.x + 1) / 2, 0, 0.999) * VOICINGS.length));

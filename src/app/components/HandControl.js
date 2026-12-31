@@ -1,9 +1,9 @@
 'use client';
 
 // Opt-in hand tracking. Nothing loads (and no camera prompt appears) until
-// the visitor clicks the pill. While on, your hand conducts the background chords:
+// the visitor clicks the pill. While on, your hand controls the background chords:
 //   index fingertip  -> which chord (left/right) and where on the staff (up/down)
-//   pinch            -> how many notes
+//   thumb-index pinch -> how many notes, and how tightly the chord is spread
 //   tilt             -> bends the notes
 
 import { useEffect, useRef, useState } from 'react';
@@ -13,9 +13,9 @@ const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
 const ease = (prev, next, a = 0.25) => prev + (next - prev) * a;
 
 const HINTS = [
-  'point with your index finger: left to right picks the chord',
-  'raise or lower it to move the notes up and down the staff',
-  'close your fingers to squeeze the chord together, open them to spread it wide',
+  'move your hand left or right to pick a chord',
+  'raise or lower it to move the notes',
+  'pinch to drop notes, open to add them',
   'tilt your hand to bend the notes',
 ];
 
@@ -226,7 +226,7 @@ export default function HandControl({ control }) {
       >
         <span className="hand-dot" />
         {status === 'loading' && 'waking up the camera…'}
-        {status === 'off' && 'steer with your hand'}
+        {status === 'off' && 'try hand control'}
         {status === 'on' && (seen ? 'hand tracking on' : 'looking for your hand…')}
         {status === 'error' && errorText}
       </button>
